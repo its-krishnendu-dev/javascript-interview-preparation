@@ -93,3 +93,100 @@ console.log("Q5. Odd:", odd);
 // Q4. Second Largest: 30
 // Q5. Even: [10, 20, 30]
 // Q5. Odd: [15, 25, 35]
+
+
+/*
+========================================
+DAY 1 - JAVASCRIPT ARRAY QUIZ
+========================================
+
+Q1. Which property gives the number of elements in an array?
+A. size
+B. length
+C. count
+D. total
+Answer: B
+
+Q2. What is the output?
+const numbers = [10, 20, 30];
+console.log(numbers[1]);
+
+A. 10
+B. 20
+C. 30
+D. undefined
+Answer: B
+
+Q3. Which method adds an element to the end of an array?
+A. pop()
+B. shift()
+C. push()
+D. unshift()
+Answer: C
+
+Q4. What does pop() do?
+A. Removes the first element
+B. Removes the last element
+C. Adds an element
+D. Sorts the array
+Answer: B
+
+Q5. What is the output?
+const numbers = [5, 10, 15];
+numbers.push(20);
+console.log(numbers.length);
+
+A. 3
+B. 4
+C. 5
+D. 20
+Answer: B
+
+Q6. Which operator checks whether a number is even?
+A. %
+B. +
+C. /
+D. **
+Answer: A
+
+Q7. What is the output?
+const numbers = [2, 4, 6];
+console.log(numbers[0]);
+
+A. 2
+B. 4
+C. 6
+D. 0
+Answer: A
+
+Q8. Which method removes the first element?
+A. pop()
+B. shift()
+C. push()
+D. includes()
+Answer: B
+
+Q9. What is the output?
+const numbers = [10, 20, 30];
+console.log(numbers.includes(20));
+
+A. 20
+B. 1
+C. true
+D. false
+Answer: C
+
+Q10. Which loop is commonly used to visit every array element?
+A. for loop
+B. switch
+C. if statement
+D. break statement
+Answer: A
+
+========================================
+DAY 1 REVISION
+Topics: Arrays, indexing, length,
+loops, push, pop, shift, includes,
+largest, smallest, even and odd.
+========================================
+*/

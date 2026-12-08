@@ -132,3 +132,114 @@ console.log(total);
 // ==========================================
 // DAY 6 COMPLETED
 // ==========================================
+
+
+/*
+========================================
+DAY 6 - JAVASCRIPT OBJECTS QUIZ
+========================================
+
+Q1. Which syntax correctly creates an object?
+A. const student = ["Krish", 22];
+B. const student = { name: "Krish", age: 22 };
+C. const student = (name: "Krish");
+D. const student = <name, age>;
+Answer: B
+
+Q2. How can you access the name property?
+const student = { name: "Krish" };
+
+A. student.name
+B. student-name
+C. student(name)
+D. student->name
+Answer: A
+
+Q3. Which keyword deletes a property
+from an object?
+A. remove
+B. pop
+C. delete
+D. clear
+Answer: C
+
+Q4. What does Object.keys() return?
+A. An array of property names
+B. An array of property values
+C. A single property
+D. A boolean
+Answer: A
+
+Q5. What does Object.values() return?
+A. An array of keys
+B. An array of values
+C. An array of functions
+D. An object length
+Answer: B
+
+Q6. What does Object.entries() return?
+A. Only keys
+B. Only values
+C. Key-value pairs
+D. Only numbers
+Answer: C
+
+Q7. What is the output?
+const car = {
+    brand: "Toyota",
+    model: "Fortuner"
+};
+
+car.model = "Innova";
+console.log(car.model);
+
+A. Toyota
+B. Fortuner
+C. Innova
+D. undefined
+Answer: C
+
+Q8. Can properties of an object declared
+with const be changed?
+A. Yes
+B. No
+Answer: A
+
+Q9. What is the output?
+const fruits = {
+    apple: 3,
+    banana: 5,
+    orange: 2
+};
+
+console.log(Object.values(fruits).length);
+
+A. 2
+B. 3
+C. 5
+D. 10
+Answer: B
+
+Q10. What is the sum of the object values?
+const marks = {
+    maths: 80,
+    english: 70,
+    science: 90
+};
+
+A. 220
+B. 230
+C. 240
+D. 250
+Answer: C
+
+========================================
+DAY 6 REVISION
+Topics: Create objects, access properties,
+add and update properties, delete,
+Object.keys(), Object.values(),
+Object.entries() and looping through values.
+
+Recorded Quiz Score: 10/10
+========================================
+*/

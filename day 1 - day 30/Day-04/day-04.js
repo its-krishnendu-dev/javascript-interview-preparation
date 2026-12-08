@@ -145,3 +145,99 @@ if(onlyDigits){
 // Q6. Most Repeated Character: r
 // Q6. Count: 2
 // Q7. Contains Only Digits: Yes
+
+
+/*
+========================================
+DAY 4 - INTERMEDIATE JAVASCRIPT QUIZ
+========================================
+
+Q1. Which method can help remove duplicate
+values from an array when used with Set?
+A. Map
+B. Set
+C. Reduce only
+D. Join
+Answer: B
+
+Q2. What is the second-smallest distinct
+number in [5, 2, 8, 2, 4]?
+A. 2
+B. 4
+C. 5
+D. 8
+Answer: B
+
+Q3. What is the sum of numbers from 1 to 5?
+A. 10
+B. 15
+C. 20
+D. 25
+Answer: B
+
+Q4. Which method checks whether an array
+contains a particular value?
+A. includes()
+B. slice()
+C. join()
+D. reverse()
+Answer: A
+
+Q5. What is the output?
+console.log("hello".indexOf("z"));
+
+A. 0
+B. 1
+C. -1
+D. undefined
+Answer: C
+
+Q6. What is the purpose of a frequency object?
+A. To store character counts
+B. To reverse an array
+C. To sort numbers
+D. To remove spaces
+Answer: A
+
+Q7. Which loop condition visits every character
+in a string without going out of bounds?
+A. i <= str.length
+B. i < str.length
+C. i > str.length
+D. i = str.length
+Answer: B
+
+Q8. What does break do inside a loop?
+A. Skips only the current iteration
+B. Stops the loop
+C. Restarts the loop
+D. Adds an element
+Answer: B
+
+Q9. Which comparison checks whether a string
+contains only digits from 0 to 9?
+A. char >= "0" && char <= "9"
+B. char === "0" || char === "9"
+C. char > "9"
+D. char < "0"
+Answer: A
+
+Q10. When reversing each word in a sentence,
+the inner loop should work on:
+A. The entire sentence only
+B. Each individual word
+C. Only the first character
+D. The number of words
+Answer: B
+
+========================================
+DAY 4 REVISION
+Topics: Remove duplicates, second-smallest,
+missing number, common elements, reverse
+each word, most repeated character and
+digit-only string checking.
+
+Recorded Round 1 Score: 7/10
+Round 2: Unanswered
+========================================
+*/

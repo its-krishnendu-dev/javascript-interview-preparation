@@ -117,3 +117,88 @@ console.log("Q6. Unique Characters:", uniqueChars);
 // Q4. Consonant Count: 7
 // Q5. Character Frequency: { h: 1, e: 1, l: 2, o: 1 }
 // Q6. Unique Characters: progamin
+
+
+/*
+==========================================
+DAY 02 - JAVASCRIPT REVISION QUIZ
+==========================================
+
+Q1. Reverse a string.
+
+Input: "javascript"
+
+Expected Output: "tpircsavaj"
+
+Answer:
+Use a loop starting from the last character
+and build a new reversed string.
+
+
+Q2. Check whether a string is a palindrome.
+
+Input: "madam"
+
+Expected Output: "Palindrome"
+
+Answer:
+Reverse the string and compare it
+with the original string.
+
+
+Q3. Count vowels in a string.
+
+Input: "javascript"
+
+Expected Output: 3
+
+Answer:
+Check each character against a, e, i, o, u.
+Increase the count when a vowel is found.
+
+
+Q4. Count consonants in a string.
+
+Input: "javascript"
+
+Expected Output: 7
+
+Answer:
+Check each character and count it
+if it is not a vowel.
+Note: This assumes alphabetic input.
+
+
+Q5. Count character frequency.
+
+Input: "hello"
+
+Expected Output:
+{
+  h: 1,
+  e: 1,
+  l: 2,
+  o: 1
+}
+
+Answer:
+Use an object to store character counts.
+Increase the count if the character exists;
+otherwise, initialize it to 1.
+
+
+Q6. Remove duplicate characters.
+
+Input: "programming"
+
+Expected Output: "progamin"
+
+Answer:
+Build a new string and add a character
+only if it is not already included.
+
+
+==========================================
+DAY 02 REVISION COMPLETE
+==========================================
+*/

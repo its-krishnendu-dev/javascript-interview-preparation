@@ -141,3 +141,97 @@ console.log("Q8. Capitalized:", result5.trim());
 // Q6. Shortest Word: I
 // Q7. Total Words: 5
 // Q8. Capitalized: Javascript Is A Programming Language
+
+
+/*
+========================================
+DAY 3 - STRING INTERVIEW QUIZ
+========================================
+
+Q1. What does split("") do?
+A. Converts a string into an array of characters
+B. Converts a string to uppercase
+C. Removes spaces only
+D. Reverses a string
+Answer: A
+
+Q2. What is the output?
+const str = "hello";
+console.log(str.charAt(1));
+
+A. h
+B. e
+C. l
+D. o
+Answer: B
+
+Q3. Which method removes whitespace from
+the beginning and end of a string?
+A. split()
+B. trim()
+C. slice()
+D. includes()
+Answer: B
+
+Q4. What does indexOf() return when
+the searched value is not found?
+A. 0
+B. null
+C. -1
+D. undefined
+Answer: C
+
+Q5. Which method converts a character to uppercase?
+A. toUpperCase()
+B. toLowerCase()
+C. charAt()
+D. indexOf()
+Answer: A
+
+Q6. What is the output?
+const words = "I love JavaScript";
+console.log(words.split(" ").length);
+
+A. 2
+B. 3
+C. 4
+D. 16
+Answer: B
+
+Q7. Which approach helps find the first
+non-repeating character?
+A. Count each character's frequency
+B. Sort the string only
+C. Remove all vowels
+D. Convert to a number
+Answer: A
+
+Q8. What does slice(1) return for "hello"?
+A. h
+B. ello
+C. hell
+D. hello
+Answer: B
+
+Q9. Which method checks whether a string
+contains a given substring?
+A. includes()
+B. push()
+C. shift()
+D. reduce()
+Answer: A
+
+Q10. An anagram is formed when two words
+contain the same letters with the same frequencies.
+A. True
+B. False
+Answer: A
+
+========================================
+DAY 3 REVISION
+Topics: First repeating character,
+first non-repeating character, anagram,
+character frequency, longest word,
+shortest word, word count and capitalization.
+========================================
+*/
