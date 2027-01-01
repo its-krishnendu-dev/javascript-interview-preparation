@@ -530,7 +530,7 @@ D. Remove all props
 - [ ] Pass Functions as Props
 - [ ] Understand Props Children
 - [ ] Complete Product Dashboard Project
-- [ ] Answer all 10 quiz questions
+- [ ] Answer all 10 quiz questions.
 
 **Day 23 Status: Props Completed**
 
